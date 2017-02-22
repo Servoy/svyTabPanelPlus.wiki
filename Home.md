@@ -7,22 +7,24 @@ Additionally it supports:
 
 ### Tabpanel Plus Properties
 --
-The component has the following properties:
+The component has the following properties which differ from the default tabpanel:
 
 | Property   | Type          | Default       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
-| background| String| null| Background color hex code |
-| XXXX| XXXx| XXX| XXX|
-| XXXX| XXXx| XXX| XXX|
-| XXXX| XXXx| XXX| XXX|
-| XXXX| XXXx| XXX| XXX|
-| XXXX| XXXx| XXX| XXX|
-| XXXX| XXXx| XXX| XXX|
-| XXXX| XXXx| XXX| XXX|
-| XXXX| XXXx| XXX| XXX|
+| closeIconStyleClass | String | null | Style class(es) (including font-icons) for close button |
 
-### Tabpanel Plus Events
+## Tab Properties
 --
+The tabs of the component have the following properties which differ from the default tabs
+
+| Property   | Type          | Default       | Description
+| :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
+| showCloseIcon | Boolean | false | If true then close icon will be shown |
 
 ### Tabpanel Plus API
 --
+The component has the following API which differs from the default tabpanel
+
+| Method | Params | Returns | Description
+| :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
+| indexOf| form:String\|RuntimeForm | Number| Convenience method to get the (first) index of a form. A value of **-1** indicates the form was not found |
