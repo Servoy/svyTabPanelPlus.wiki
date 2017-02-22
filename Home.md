@@ -3,7 +3,7 @@ It has the same functionality as Servoy's default [Tabpanel](https://wiki.servoy
 
 Additionally it supports:
 * Close-able tabs
-* indexOf method
+* indexOf convenience method
 
 ### Tabpanel Plus Properties
 --
